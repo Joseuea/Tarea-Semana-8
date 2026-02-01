@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "A2ojAX9igho=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\VAIO\\Documents\\uea\\TERCER SEMESTRE\\ESTRUCTURA DE DATOS\\S8\\GuiaPractica02_Colas\\GuiaPractica02.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\VAIO\\.nuget\\packages\\microsoft.netcore.app.ref\\6.0.36\\microsoft.netcore.app.ref.6.0.36.nupkg.sha512",
+    "C:\\Users\\VAIO\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\6.0.36\\microsoft.windowsdesktop.app.ref.6.0.36.nupkg.sha512",
+    "C:\\Users\\VAIO\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\6.0.36\\microsoft.aspnetcore.app.ref.6.0.36.nupkg.sha512",
+    "C:\\Users\\VAIO\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\6.0.36\\microsoft.netcore.app.host.win-x64.6.0.36.nupkg.sha512"
+  ],
+  "logs": []
+}
